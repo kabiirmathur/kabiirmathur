@@ -1,16 +1,17 @@
-## Hi there 👋
+### Kabiir Mathur · AI automation engineer
 
-<!--
-**kabiirmathur/kabiirmathur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI agents that run unattended in production, and keep them safe: shared state, guardrails, evals, human sign-off and audit trails. Security-first, on AWS.
 
-Here are some ideas to get you started:
+**Start here**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it shows |
+| --- | --- |
+| [ai-agent-kit](https://github.com/kabiirmathur/ai-agent-kit) | Tool-calling agent loop with step, cost and time limits, schema-checked tools, an allow-list and a 15-scenario eval harness. 162 tests. |
+| [local-rag-kit](https://github.com/kabiirmathur/local-rag-kit) | Local RAG over PDFs where every common failure has a check. 220 offline tests, mutation-tested, real eval numbers published. |
+| [docs-chat](https://github.com/kabiirmathur/docs-chat) | Document Q&A that refuses unsupported answers and verifies every quote it cites. |
+| [halden-data-platform](https://github.com/kabiirmathur/halden-data-platform) | Marketing analytics from 7 messy sources to a tested exec dashboard. dbt, 107 daily tests. |
+| [opsflow](https://github.com/kabiirmathur/opsflow) | Multi-tenant field-service automation: signed webhooks, AI ticket triage, OCR intake, 254 tests in CI. |
+
+**Stack:** Python · TypeScript · SQL · LLM APIs · AWS · Terraform · dbt · Postgres · Docker
+
+ISC2 Certified in Cybersecurity. Open to AI engineer and forward deployed engineer roles, India or remote. Reach me at kabiirmathur.dev@gmail.com
