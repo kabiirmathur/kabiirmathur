@@ -1,4 +1,4 @@
-### Kabiir Mathur · AI automation engineer
+### Kabiir Mathur · Applied AI Engineer
 
 I build AI agents that run unattended in production, and keep them safe: shared state, guardrails, evals, human sign-off and audit trails. Security-first, on AWS.
 
@@ -19,4 +19,4 @@ Also: [ai-agent-kit](https://github.com/kabiirmathur/ai-agent-kit) (tool-calling
 
 **Stack:** Python · TypeScript · SQL · LLM APIs · RAG · voice agents · AWS · Terraform · dbt · Postgres · Docker
 
-ISC2 Certified in Cybersecurity. Open to AI engineer and forward deployed engineer roles, India or remote. Reach me at kabiirmathur.dev@gmail.com
+ISC2 Certified in Cybersecurity. Open to AI engineer and forward deployed engineer roles, fully remote from India. Reach me at kabiirmathur.dev@gmail.com
