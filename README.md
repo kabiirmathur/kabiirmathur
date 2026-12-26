@@ -1,4 +1,4 @@
-### Kabiir Mathur · Applied AI SECURITY Engineer
+### Kabiir Mathur · Applied AI Security Engineer
 
 I build AI agents that run unattended in production, and keep them safe: shared state, guardrails, evals, human sign-off and audit trails. Security-first, on AWS.
 
