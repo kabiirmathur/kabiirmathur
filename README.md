@@ -15,8 +15,6 @@ I build AI agents that run unattended in production, and keep them safe: shared 
 | [rag-checked-citations](https://github.com/kabiirmathur/rag-checked-citations) | Ask-your-documents assistant with checked citations. 96.7% answer accuracy on a 36-question eval, 6 of 6 "I don't know" on uncovered questions, pgvector, rate limits and a daily cost cap. |
 | [aws-security-baseline](https://github.com/kabiirmathur/aws-security-baseline) | Terraform baseline mapped to all 63 CIS AWS v5.0.0 recommendations, multi-account per the AWS SRA, OIDC deploys with no stored keys, 285 IAM simulator checks, a tamper watcher the pipeline can't touch. |
 
-Also: [ai-agent-kit](https://github.com/kabiirmathur/ai-agent-kit) (tool-calling agent loop with limits, 162 tests) · [halden-data-platform](https://github.com/kabiirmathur/halden-data-platform) (dbt analytics, 107 daily tests) · [opsflow](https://github.com/kabiirmathur/opsflow) (field-service automation, 254 tests) · [local-rag-kit](https://github.com/kabiirmathur/local-rag-kit) (offline RAG, 220 tests, mutation-tested) · [docs-chat](https://github.com/kabiirmathur/docs-chat) · [supabase-audit-kit](https://github.com/kabiirmathur/supabase-audit-kit)
-
 **Stack:** Python · TypeScript · SQL · LLM APIs · RAG · voice agents · AWS · Terraform · dbt · Postgres · Docker
 
 ISC2 Certified in Cybersecurity. Open to AI engineer and forward deployed engineer roles, fully remote from India. Reach me at kabiirmathur.dev@gmail.com
