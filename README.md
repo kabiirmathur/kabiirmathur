@@ -1,6 +1,6 @@
 ### Kabiir Mathur · Applied AI Security Engineer
 
-I build AI agents that run unattended in production, and keep them safe: shared state, guardrails, evals, human sign-off and audit trails. Security-first, on AWS.
+I build AI agents that can run unattended, and the tests that show whether they stay safe: shared state, guardrails, evals, human sign-off and audit trails. Security-first, on AWS.
 
 **Try them live:** [kabiirlabs.com](https://kabiirlabs.com) is an AI voice receptionist you can call or talk to in your browser. [fernhollow-docs.vercel.app](https://fernhollow-docs.vercel.app) answers questions from a company handbook, cites every source and says "I don't know" when it should.
 
@@ -8,7 +8,7 @@ I build AI agents that run unattended in production, and keep them safe: shared 
 
 | Project | What it shows |
 | --- | --- |
-| [grantrace](https://github.com/kabiirmathur/grantrace) | Tests whether AI-agent gateways keep their permission promises while access changes and parts fail, the way Jepsen tests databases. Rediscovered 4 published bugs in 2 gateways and caught 18 of 18 deliberate breaks. |
+| [grantrace](https://github.com/kabiirmathur/grantrace) | Tests whether AI-agent gateways keep their permission promises while access changes and parts fail, the way Jepsen tests databases. Rediscovered 3 published bugs and part of a 4th in 2 gateways, and caught 18 of 18 deliberate breaks. |
 | [unattended](https://github.com/kabiirmathur/unattended) | An AI agent that handles bookings, cancellations and deposit refunds for six fictional clinics, and the tests that try to break it. 378 conversations, 878 process kills, no refund lost or doubled. |
 | [agent-db-role](https://github.com/kabiirmathur/agent-db-role) | Gives an AI agent its own Postgres login instead of trusting a check on its SQL. Of 13 attack queries, the text check let 9 through, a `SET ROLE` prefix 2, the agent's own login 0. |
 | [frontdesk](https://github.com/kabiirmathur/frontdesk) | The code behind the live voice receptionist: calls, Google Calendar booking without double-booking, email confirmations, Stripe deposits. |
